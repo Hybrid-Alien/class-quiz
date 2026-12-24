@@ -1,0 +1,17 @@
+[Unit]
+Description=Class Quiz Flask service
+After=network.target mysql.service
+Requires=mysql.service
+
+[Service]
+User=classquiz
+Group=classquiz
+WorkingDirectory=/opt/class-quiz/backend
+EnvironmentFile=/etc/class-quiz.env
+ExecStart=/opt/class-quiz/venv/bin/gunicorn --bind 127.0.0.1:8000 --workers 2 --threads 2 app:app
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

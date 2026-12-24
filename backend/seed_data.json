@@ -1,0 +1,2952 @@
+{
+ "users": [
+  {
+   "id": "d1",
+   "role": "doctor",
+   "name": "Dr. Ahmed Hassan",
+   "email": "doctor@demo.edu",
+   "password": "123456",
+   "code": ""
+  },
+  {
+   "id": "s1",
+   "role": "student",
+   "name": "Zeinab Ali",
+   "email": "student@demo.edu",
+   "password": "123456",
+   "code": "S261001"
+  },
+  {
+   "id": "s2",
+   "role": "student",
+   "name": "Omar Khaled",
+   "email": "student2@demo.edu",
+   "password": "123456",
+   "code": "S261002"
+  },
+  {
+   "id": "s3",
+   "role": "student",
+   "name": "Sara Mahmoud",
+   "email": "student3@demo.edu",
+   "password": "123456",
+   "code": "S261003"
+  },
+  {
+   "id": "s4",
+   "role": "student",
+   "name": "Youssef Adel",
+   "email": "student4@demo.edu",
+   "password": "123456",
+   "code": "S261004"
+  },
+  {
+   "id": "s5",
+   "role": "student",
+   "name": "Mariam Samir",
+   "email": "student5@demo.edu",
+   "password": "123456",
+   "code": "S261005"
+  },
+  {
+   "id": "s6",
+   "role": "student",
+   "name": "Hassan Ibrahim",
+   "email": "student6@demo.edu",
+   "password": "123456",
+   "code": "S261006"
+  },
+  {
+   "id": "s7",
+   "role": "student",
+   "name": "Nour Tarek",
+   "email": "student7@demo.edu",
+   "password": "123456",
+   "code": "S261007"
+  },
+  {
+   "id": "s8",
+   "role": "student",
+   "name": "Ali Mostafa",
+   "email": "student8@demo.edu",
+   "password": "123456",
+   "code": "S261008"
+  },
+  {
+   "id": "s9",
+   "role": "student",
+   "name": "Laila Hany",
+   "email": "student9@demo.edu",
+   "password": "123456",
+   "code": "S261009"
+  }
+ ],
+ "courses": [
+  {
+   "id": "c1",
+   "code": "CS101",
+   "title": {
+    "en": "Python Programming",
+    "ar": "برمجة بايثون"
+   },
+   "icon": "bi-code-slash",
+   "color1": "#4f46e5",
+   "color2": "#7c3aed",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c1a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c1b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c1c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "code": "CS201",
+   "title": {
+    "en": "Web Development",
+    "ar": "تطوير الويب"
+   },
+   "icon": "bi-globe2",
+   "color1": "#0891b2",
+   "color2": "#2563eb",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c2a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c2b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c2c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "code": "CS210",
+   "title": {
+    "en": "Databases",
+    "ar": "قواعد البيانات"
+   },
+   "icon": "bi-database",
+   "color1": "#16a34a",
+   "color2": "#0d9488",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c3a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c3b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c3c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "code": "CS220",
+   "title": {
+    "en": "Operating Systems & Linux",
+    "ar": "نظم التشغيل ولينكس"
+   },
+   "icon": "bi-terminal",
+   "color1": "#ea580c",
+   "color2": "#dc2626",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c4a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c4b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c4c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "code": "CS230",
+   "title": {
+    "en": "Computer Networks",
+    "ar": "شبكات الحاسب"
+   },
+   "icon": "bi-diagram-3",
+   "color1": "#9333ea",
+   "color2": "#db2777",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c5a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c5b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c5c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "code": "CS310",
+   "title": {
+    "en": "Cloud Computing & DevOps",
+    "ar": "الحوسبة السحابية وDevOps"
+   },
+   "icon": "bi-cloud",
+   "color1": "#0f766e",
+   "color2": "#1d4ed8",
+   "doctorId": "d1",
+   "students": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "sections": [
+    {
+     "id": "c6a",
+     "title": {
+      "en": "Week 1 — Introduction",
+      "ar": "الأسبوع الأول — مقدمة"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Syllabus.pdf",
+       "size": "240 KB"
+      },
+      {
+       "type": "file",
+       "title": "Lecture 1 — Introduction.pdf",
+       "size": "1.2 MB"
+      }
+     ]
+    },
+    {
+     "id": "c6b",
+     "title": {
+      "en": "Week 2 — Core Topics",
+      "ar": "الأسبوع الثاني — الموضوعات الأساسية"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lecture 2 — Core Concepts.pdf",
+       "size": "2.1 MB"
+      },
+      {
+       "type": "assignment",
+       "title": {
+        "en": "Assignment 1",
+        "ar": "الواجب الأول"
+       },
+       "due": "2026-12-30T21:27:11.364Z"
+      }
+     ]
+    },
+    {
+     "id": "c6c",
+     "title": {
+      "en": "Week 3 — Practice",
+      "ar": "الأسبوع الثالث — تطبيق عملي"
+     },
+     "items": [
+      {
+       "type": "file",
+       "title": "Lab 1 — Exercises.pdf",
+       "size": "860 KB"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "courseId": "c1",
+   "type": "single",
+   "text": "What is the output of print(type(3.0))?",
+   "code": null,
+   "options": [
+    "<class 'int'>",
+    "<class 'float'>",
+    "<class 'str'>",
+    "<class 'double'>"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "مقدمة في بايثون",
+   "difficulty": "medium",
+   "tags": [
+    "امتحان 2024"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c1"
+   ]
+  },
+  {
+   "id": "q2",
+   "courseId": "c1",
+   "type": "single",
+   "text": "What does this code print?",
+   "code": {
+    "lang": "python",
+    "src": "x = [1, 2, 3]\nx.append(4)\nprint(len(x))"
+   },
+   "options": [
+    "3",
+    "4",
+    "5",
+    "Error"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أنواع البيانات",
+   "difficulty": "medium",
+   "tags": [
+    "أساسيات"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c1"
+   ]
+  },
+  {
+   "id": "q3",
+   "courseId": "c1",
+   "type": "multi",
+   "text": "Which of these are built-in Python data types?",
+   "code": null,
+   "options": [
+    "list",
+    "tuple",
+    "array[]",
+    "dict"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "accepted": [],
+   "points": 3,
+   "partial": true,
+   "maxSelections": 0,
+   "chapter": "الدوال والتحكم",
+   "difficulty": "easy",
+   "tags": [
+    "بايثون"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c1"
+   ],
+   "review": {
+    "state": "done",
+    "note": "الصياغة واضحة والأربع اختيارات متساوية في الطول.",
+    "by": "Dr. Mona Fathy",
+    "at": "2026-12-19T21:27:11.364Z"
+   }
+  },
+  {
+   "id": "q4",
+   "courseId": "c1",
+   "type": "tf",
+   "text": "Python is a statically typed language.",
+   "code": null,
+   "options": [],
+   "answer": false,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "مقدمة في بايثون",
+   "difficulty": "medium",
+   "tags": [
+    "امتحان 2024"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c1"
+   ]
+  },
+  {
+   "id": "q5",
+   "courseId": "c1",
+   "type": "short",
+   "text": "Which keyword is used to define a function in Python?",
+   "code": null,
+   "options": [],
+   "answer": null,
+   "accepted": [
+    "def"
+   ],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أنواع البيانات",
+   "difficulty": "hard",
+   "tags": [
+    "أساسيات",
+    "امتحان 2024"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c1",
+    "c2"
+   ],
+   "review": {
+    "state": "pending",
+    "note": "",
+    "by": "Dr. Mona Fathy",
+    "at": "2026-12-22T21:27:11.364Z"
+   }
+  },
+  {
+   "id": "q6",
+   "courseId": "c2",
+   "type": "single",
+   "text": "Which tag defines the largest heading in HTML?",
+   "code": null,
+   "options": [
+    "<h6>",
+    "<h1>",
+    "<head>",
+    "<header>"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أساسيات HTML",
+   "difficulty": "medium",
+   "tags": [
+    "فرونت"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q7",
+   "courseId": "c2",
+   "type": "single",
+   "text": "Which CSS property changes the text colour?",
+   "code": null,
+   "options": [
+    "font-color",
+    "text-style",
+    "color",
+    "fg"
+   ],
+   "answer": 2,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "تنسيق CSS",
+   "difficulty": "medium",
+   "tags": [
+    "تنسيق CSS",
+    "ألوان",
+    "خطوط",
+    "امتحان 2024"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q8",
+   "courseId": "c2",
+   "type": "multi",
+   "text": "Which of these are JavaScript libraries or frameworks?",
+   "code": null,
+   "options": [
+    "React",
+    "Django",
+    "Vue",
+    "Flask"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "accepted": [],
+   "points": 3,
+   "partial": true,
+   "maxSelections": 2,
+   "chapter": "جافاسكريبت",
+   "difficulty": "easy",
+   "tags": [
+    "ويب"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q9",
+   "courseId": "c2",
+   "type": "tf",
+   "text": "CSS stands for Cascading Style Sheets.",
+   "code": null,
+   "options": [],
+   "answer": true,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أساسيات HTML",
+   "difficulty": "medium",
+   "tags": [
+    "فرونت"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q10",
+   "courseId": "c2",
+   "type": "short",
+   "text": "What does DOM stand for?",
+   "code": null,
+   "options": [],
+   "answer": null,
+   "accepted": [
+    "document object model"
+   ],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "تنسيق CSS",
+   "difficulty": "hard",
+   "tags": [
+    "امتحان 2024",
+    "فرونت"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q11",
+   "courseId": "c2",
+   "type": "single",
+   "text": "What does this JavaScript code print?",
+   "code": {
+    "lang": "javascript",
+    "src": "console.log(typeof null);"
+   },
+   "options": [
+    "null",
+    "object",
+    "undefined",
+    "number"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "جافاسكريبت",
+   "difficulty": "easy",
+   "tags": [
+    "ويب"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c2"
+   ]
+  },
+  {
+   "id": "q12",
+   "courseId": "c3",
+   "type": "single",
+   "text": "Which SQL statement retrieves data from a table?",
+   "code": null,
+   "options": [
+    "INSERT",
+    "SELECT",
+    "UPDATE",
+    "DROP"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "استعلامات SQL",
+   "difficulty": "medium",
+   "tags": [
+    "sql"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c3"
+   ]
+  },
+  {
+   "id": "q13",
+   "courseId": "c3",
+   "type": "single",
+   "text": "Which clause filters rows in a query?",
+   "code": null,
+   "options": [
+    "ORDER BY",
+    "GROUP BY",
+    "WHERE",
+    "LIMIT"
+   ],
+   "answer": 2,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "قيود الجداول",
+   "difficulty": "medium",
+   "tags": [
+    "امتحان 2023"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c3"
+   ]
+  },
+  {
+   "id": "q14",
+   "courseId": "c3",
+   "type": "tf",
+   "text": "A PRIMARY KEY column can contain NULL values.",
+   "code": null,
+   "options": [],
+   "answer": false,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "الدوال التجميعية",
+   "difficulty": "easy",
+   "tags": [
+    "قواعد"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c3"
+   ]
+  },
+  {
+   "id": "q15",
+   "courseId": "c3",
+   "type": "short",
+   "text": "Which keyword removes duplicate rows from a SELECT result?",
+   "code": null,
+   "options": [],
+   "answer": null,
+   "accepted": [
+    "distinct"
+   ],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "استعلامات SQL",
+   "difficulty": "medium",
+   "tags": [
+    "sql"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c3"
+   ]
+  },
+  {
+   "id": "q16",
+   "courseId": "c3",
+   "type": "multi",
+   "text": "Which of these are SQL aggregate functions?",
+   "code": null,
+   "options": [
+    "COUNT",
+    "SUM",
+    "JOIN",
+    "AVG"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "accepted": [],
+   "points": 3,
+   "partial": true,
+   "maxSelections": 0,
+   "chapter": "قيود الجداول",
+   "difficulty": "hard",
+   "tags": [
+    "امتحان 2023",
+    "sql"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c3"
+   ]
+  },
+  {
+   "id": "q17",
+   "courseId": "c4",
+   "type": "single",
+   "text": "Which Linux command lists files in a directory?",
+   "code": null,
+   "options": [
+    "ls",
+    "cd",
+    "pwd",
+    "rm"
+   ],
+   "answer": 0,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أوامر لينكس",
+   "difficulty": "medium",
+   "tags": [
+    "لينكس"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c4"
+   ]
+  },
+  {
+   "id": "q18",
+   "courseId": "c4",
+   "type": "single",
+   "text": "Which command prints the current working directory?",
+   "code": null,
+   "options": [
+    "pwd",
+    "cwd",
+    "dir",
+    "whereami"
+   ],
+   "answer": 0,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "الصلاحيات",
+   "difficulty": "medium",
+   "tags": [
+    "سطر الأوامر"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c4"
+   ]
+  },
+  {
+   "id": "q19",
+   "courseId": "c4",
+   "type": "tf",
+   "text": "The 'chmod' command changes file permissions.",
+   "code": null,
+   "options": [],
+   "answer": true,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "إدارة العمليات",
+   "difficulty": "easy",
+   "tags": [
+    "لينكس"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c4"
+   ]
+  },
+  {
+   "id": "q20",
+   "courseId": "c4",
+   "type": "short",
+   "text": "Which command shows running processes interactively?",
+   "code": null,
+   "options": [],
+   "answer": null,
+   "accepted": [
+    "top",
+    "htop"
+   ],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "أوامر لينكس",
+   "difficulty": "medium",
+   "tags": [
+    "سطر الأوامر"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c4"
+   ]
+  },
+  {
+   "id": "q21",
+   "courseId": "c5",
+   "type": "single",
+   "text": "Which OSI layer is responsible for routing?",
+   "code": null,
+   "options": [
+    "Physical",
+    "Data Link",
+    "Network",
+    "Transport"
+   ],
+   "answer": 2,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "طبقات الشبكة",
+   "difficulty": "medium",
+   "tags": [
+    "شبكات"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c5"
+   ]
+  },
+  {
+   "id": "q22",
+   "courseId": "c5",
+   "type": "single",
+   "text": "Which protocol assigns IP addresses automatically?",
+   "code": null,
+   "options": [
+    "DNS",
+    "DHCP",
+    "FTP",
+    "SMTP"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "العناوين والبروتوكولات",
+   "difficulty": "medium",
+   "tags": [
+    "بروتوكولات"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c5"
+   ]
+  },
+  {
+   "id": "q23",
+   "courseId": "c5",
+   "type": "tf",
+   "text": "HTTP uses port 443 by default.",
+   "code": null,
+   "options": [],
+   "answer": false,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "النقل",
+   "difficulty": "easy",
+   "tags": [
+    "شبكات"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c5"
+   ]
+  },
+  {
+   "id": "q24",
+   "courseId": "c5",
+   "type": "multi",
+   "text": "Which of these are transport layer protocols?",
+   "code": null,
+   "options": [
+    "TCP",
+    "UDP",
+    "IP",
+    "HTTP"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "accepted": [],
+   "points": 3,
+   "partial": true,
+   "maxSelections": 0,
+   "chapter": "طبقات الشبكة",
+   "difficulty": "medium",
+   "tags": [
+    "بروتوكولات"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c5"
+   ]
+  },
+  {
+   "id": "q25",
+   "courseId": "c6",
+   "type": "single",
+   "text": "Which tool is used to run containers?",
+   "code": null,
+   "options": [
+    "Docker",
+    "Nginx",
+    "Git",
+    "MySQL"
+   ],
+   "answer": 0,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "حاويات Docker",
+   "difficulty": "medium",
+   "tags": [
+    "devops"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c6"
+   ]
+  },
+  {
+   "id": "q26",
+   "courseId": "c6",
+   "type": "single",
+   "text": "What is the smallest deployable unit in Kubernetes?",
+   "code": null,
+   "options": [
+    "Node",
+    "Pod",
+    "Service",
+    "Cluster"
+   ],
+   "answer": 1,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "كوبرنيتس",
+   "difficulty": "medium",
+   "tags": [
+    "سحابة"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c6"
+   ]
+  },
+  {
+   "id": "q27",
+   "courseId": "c6",
+   "type": "tf",
+   "text": "Minikube runs a local Kubernetes cluster.",
+   "code": null,
+   "options": [],
+   "answer": true,
+   "accepted": [],
+   "points": 1,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "النشر",
+   "difficulty": "easy",
+   "tags": [
+    "devops"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c6"
+   ]
+  },
+  {
+   "id": "q28",
+   "courseId": "c6",
+   "type": "short",
+   "text": "Which file defines a multi-container app for Docker Compose?",
+   "code": null,
+   "options": [],
+   "answer": null,
+   "accepted": [
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "docker compose"
+   ],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "حاويات Docker",
+   "difficulty": "medium",
+   "tags": [
+    "سحابة"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c6"
+   ]
+  },
+  {
+   "id": "q29",
+   "courseId": "c6",
+   "type": "single",
+   "text": "Which Kubernetes object keeps a desired number of Pod replicas running?",
+   "code": null,
+   "options": [
+    "Deployment",
+    "ConfigMap",
+    "Ingress",
+    "Secret"
+   ],
+   "answer": 0,
+   "accepted": [],
+   "points": 2,
+   "partial": false,
+   "maxSelections": 0,
+   "chapter": "كوبرنيتس",
+   "difficulty": "hard",
+   "tags": [
+    "devops"
+   ],
+   "archived": false,
+   "courseIds": [
+    "c6"
+   ]
+  }
+ ],
+ "exams": [
+  {
+   "id": "e1",
+   "courseId": "c1",
+   "type": "quiz",
+   "title": "Python Basics Quiz",
+   "status": "published",
+   "opens": "2026-12-22T21:27:11.364Z",
+   "closes": "2026-12-26T21:27:11.364Z",
+   "duration": 20,
+   "attempts": 2,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "courseId": "c1",
+   "type": "midterm",
+   "title": "Programming Midterm",
+   "status": "published",
+   "opens": "2026-12-23T20:57:11.364Z",
+   "closes": "2026-12-23T23:27:11.364Z",
+   "duration": 60,
+   "attempts": 1,
+   "passMark": 50,
+   "password": "mid2026",
+   "shuffleQuestions": true,
+   "shuffleOptions": true,
+   "allowBack": false,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "after_close",
+   "gradesReleased": false,
+   "answerReview": "never",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "courseId": "c2",
+   "type": "quiz",
+   "title": "HTML & CSS Quiz",
+   "status": "published",
+   "opens": "2026-12-13T21:27:11.364Z",
+   "closes": "2026-12-16T21:27:11.364Z",
+   "duration": 15,
+   "attempts": 1,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "after_close",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "courseId": "c2",
+   "type": "quiz",
+   "title": "JavaScript Quiz",
+   "status": "published",
+   "opens": "2026-12-23T19:27:11.364Z",
+   "closes": "2026-12-29T21:27:11.364Z",
+   "duration": 15,
+   "attempts": 2,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q11",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    },
+    {
+     "qid": "q6",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "courseId": "c3",
+   "type": "quiz",
+   "title": "SQL Basics Quiz",
+   "status": "published",
+   "opens": "2026-12-22T21:27:11.364Z",
+   "closes": "2026-12-27T21:27:11.364Z",
+   "duration": 15,
+   "attempts": 3,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": true,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q12",
+     "points": 2
+    },
+    {
+     "qid": "q13",
+     "points": 2
+    },
+    {
+     "qid": "q14",
+     "points": 1
+    },
+    {
+     "qid": "q15",
+     "points": 2
+    },
+    {
+     "qid": "q16",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "courseId": "c3",
+   "type": "final",
+   "title": "Databases Final Exam",
+   "status": "draft",
+   "opens": "2027-01-06T21:27:11.364Z",
+   "closes": "2027-01-07T00:27:11.364Z",
+   "duration": 90,
+   "attempts": 1,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q12",
+     "points": 2
+    },
+    {
+     "qid": "q13",
+     "points": 2
+    },
+    {
+     "qid": "q14",
+     "points": 1
+    },
+    {
+     "qid": "q15",
+     "points": 2
+    },
+    {
+     "qid": "q16",
+     "points": 3
+    }
+   ],
+   "blueprint": {
+    "single": 3,
+    "multi": 2,
+    "tf": 1,
+    "short": 1
+   }
+  },
+  {
+   "id": "e7",
+   "courseId": "c4",
+   "type": "quiz",
+   "title": "Linux Commands Quiz",
+   "status": "published",
+   "opens": "2026-12-24T21:27:11.364Z",
+   "closes": "2026-12-26T21:27:11.364Z",
+   "duration": 10,
+   "attempts": 2,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q17",
+     "points": 2
+    },
+    {
+     "qid": "q18",
+     "points": 2
+    },
+    {
+     "qid": "q19",
+     "points": 1
+    },
+    {
+     "qid": "q20",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e8",
+   "courseId": "c5",
+   "type": "midterm",
+   "title": "Networks Midterm",
+   "status": "published",
+   "opens": "2026-12-03T21:27:11.364Z",
+   "closes": "2026-12-03T23:27:11.364Z",
+   "duration": 45,
+   "attempts": 1,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "manual",
+   "gradesReleased": true,
+   "answerReview": "after_close",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "e9",
+   "courseId": "c6",
+   "type": "quiz",
+   "title": "Docker & Kubernetes Quiz",
+   "status": "published",
+   "opens": "2026-12-22T21:27:11.364Z",
+   "closes": "2026-12-28T21:27:11.364Z",
+   "duration": 20,
+   "attempts": 2,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q25",
+     "points": 2
+    },
+    {
+     "qid": "q26",
+     "points": 2
+    },
+    {
+     "qid": "q27",
+     "points": 1
+    },
+    {
+     "qid": "q28",
+     "points": 2
+    },
+    {
+     "qid": "q29",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "courseId": "c6",
+   "type": "final",
+   "title": "DevOps Final Exam",
+   "status": "published",
+   "opens": "2027-01-01T21:27:11.364Z",
+   "closes": "2027-01-01T23:27:11.364Z",
+   "duration": 60,
+   "attempts": 1,
+   "passMark": 50,
+   "password": "",
+   "shuffleQuestions": false,
+   "shuffleOptions": false,
+   "allowBack": true,
+   "calculator": false,
+   "allowlist": [],
+   "year": "",
+   "gradeRelease": "immediately",
+   "gradesReleased": false,
+   "answerReview": "immediately",
+   "randomCount": 0,
+   "randomPoints": 1,
+   "questions": [
+    {
+     "qid": "q25",
+     "points": 2
+    },
+    {
+     "qid": "q26",
+     "points": 2
+    },
+    {
+     "qid": "q27",
+     "points": 1
+    },
+    {
+     "qid": "q28",
+     "points": 2
+    },
+    {
+     "qid": "q29",
+     "points": 2
+    }
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "id": "ac8srz4p",
+   "examId": "e3",
+   "userId": "s1",
+   "startedAt": "2026-12-14T21:27:11.364Z",
+   "finishedAt": "2026-12-14T21:34:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 2,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": true,
+    "q10": "n/a"
+   },
+   "flags": [],
+   "manual": {
+    "q10": 0
+   },
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "a5ydq9ni",
+   "examId": "e3",
+   "userId": "s2",
+   "startedAt": "2026-12-14T21:47:11.364Z",
+   "finishedAt": "2026-12-14T21:55:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 3,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": true,
+    "q10": "n/a"
+   },
+   "flags": [],
+   "manual": {
+    "q10": 0
+   },
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 6,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "a4c9spdz",
+   "examId": "e3",
+   "userId": "s3",
+   "startedAt": "2026-12-14T22:07:11.364Z",
+   "finishedAt": "2026-12-14T22:16:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 2,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": true,
+    "q10": "document object model"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 10,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "an1otar1",
+   "examId": "e3",
+   "userId": "s4",
+   "startedAt": "2026-12-14T22:27:11.364Z",
+   "finishedAt": "2026-12-14T22:37:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 2,
+    "q7": 2,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": false,
+    "q10": "document object model"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 1,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "ael7evnc",
+   "examId": "e3",
+   "userId": "s5",
+   "startedAt": "2026-12-14T22:47:11.364Z",
+   "finishedAt": "2026-12-14T22:58:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 2,
+    "q7": 3,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": false,
+    "q10": "n/a"
+   },
+   "flags": [],
+   "manual": {
+    "q10": 0
+   },
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 3,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "auukhrw8",
+   "examId": "e3",
+   "userId": "s6",
+   "startedAt": "2026-12-14T23:07:11.364Z",
+   "finishedAt": "2026-12-14T23:19:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 2,
+    "q8": [
+     1
+    ],
+    "q9": true,
+    "q10": "document object model"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "a92m2ezz",
+   "examId": "e3",
+   "userId": "s7",
+   "startedAt": "2026-12-14T23:27:11.364Z",
+   "finishedAt": "2026-12-14T23:40:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 2,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": true,
+    "q10": "document object model"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 10,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "an19dli9",
+   "examId": "e3",
+   "userId": "s8",
+   "startedAt": "2026-12-14T23:47:11.364Z",
+   "finishedAt": "2026-12-15T00:01:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 2,
+    "q7": 3,
+    "q8": [
+     0,
+     2
+    ],
+    "q9": false,
+    "q10": "n/a"
+   },
+   "flags": [],
+   "manual": {
+    "q10": 0
+   },
+   "tabLeaves": 1,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 3,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "a4qsrm3z",
+   "examId": "e3",
+   "userId": "s9",
+   "startedAt": "2026-12-15T00:07:11.364Z",
+   "finishedAt": "2026-12-15T00:13:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q6",
+     "points": 2
+    },
+    {
+     "qid": "q7",
+     "points": 2
+    },
+    {
+     "qid": "q8",
+     "points": 3
+    },
+    {
+     "qid": "q9",
+     "points": 1
+    },
+    {
+     "qid": "q10",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q6": 1,
+    "q7": 2,
+    "q8": [
+     1
+    ],
+    "q9": true,
+    "q10": "document object model"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "am252ubx",
+   "examId": "e8",
+   "userId": "s1",
+   "startedAt": "2026-12-03T21:27:11.364Z",
+   "finishedAt": "2026-12-03T21:34:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 1,
+    "q23": false,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "ak42vuit",
+   "examId": "e8",
+   "userId": "s2",
+   "startedAt": "2026-12-03T21:32:11.364Z",
+   "finishedAt": "2026-12-03T21:40:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 2,
+    "q23": false,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 6,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "aqrtks4b",
+   "examId": "e8",
+   "userId": "s3",
+   "startedAt": "2026-12-03T21:37:11.364Z",
+   "finishedAt": "2026-12-03T21:46:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 1,
+    "q23": false,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "aizc573d",
+   "examId": "e8",
+   "userId": "s4",
+   "startedAt": "2026-12-03T21:42:11.364Z",
+   "finishedAt": "2026-12-03T21:52:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 3,
+    "q22": 1,
+    "q23": false,
+    "q24": [
+     2
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 1,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 3,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "au1cgf3f",
+   "examId": "e8",
+   "userId": "s5",
+   "startedAt": "2026-12-03T21:47:11.364Z",
+   "finishedAt": "2026-12-03T21:58:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 3,
+    "q22": 2,
+    "q23": false,
+    "q24": [
+     2
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 1,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "a024rky2",
+   "examId": "e8",
+   "userId": "s6",
+   "startedAt": "2026-12-03T21:52:11.364Z",
+   "finishedAt": "2026-12-03T22:04:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 1,
+    "q23": true,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "aze8xn2l",
+   "examId": "e8",
+   "userId": "s7",
+   "startedAt": "2026-12-03T21:57:11.364Z",
+   "finishedAt": "2026-12-03T22:10:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 1,
+    "q23": false,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "aug59amw",
+   "examId": "e8",
+   "userId": "s8",
+   "startedAt": "2026-12-03T22:02:11.364Z",
+   "finishedAt": "2026-12-03T22:16:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 3,
+    "q22": 2,
+    "q23": false,
+    "q24": [
+     2
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 1,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 1,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "aujzb9on",
+   "examId": "e8",
+   "userId": "s9",
+   "startedAt": "2026-12-03T22:07:11.364Z",
+   "finishedAt": "2026-12-03T22:13:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q21",
+     "points": 2
+    },
+    {
+     "qid": "q22",
+     "points": 2
+    },
+    {
+     "qid": "q23",
+     "points": 1
+    },
+    {
+     "qid": "q24",
+     "points": 3
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q21": 2,
+    "q22": 1,
+    "q23": true,
+    "q24": [
+     0,
+     1
+    ]
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 8,
+   "pending": 0
+  },
+  {
+   "id": "a423idle",
+   "examId": "e1",
+   "userId": "s1",
+   "startedAt": "2026-12-23T01:27:11.364Z",
+   "finishedAt": "2026-12-23T01:34:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+     0,
+     1,
+     3
+    ],
+    "q4": false,
+    "q5": "n/a"
+   },
+   "flags": [],
+   "manual": {
+    "q5": 0
+   },
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "aps8cpnr",
+   "examId": "e1",
+   "userId": "s2",
+   "startedAt": "2026-12-23T01:57:11.364Z",
+   "finishedAt": "2026-12-23T02:05:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 1,
+    "q2": 2,
+    "q3": [
+     0,
+     1,
+     3
+    ],
+    "q4": false,
+    "q5": "def"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 8,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "auyq84gf",
+   "examId": "e1",
+   "userId": "s3",
+   "startedAt": "2026-12-23T02:27:11.364Z",
+   "finishedAt": "2026-12-23T02:36:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 1,
+    "q2": 2,
+    "q3": [
+     2
+    ],
+    "q4": false,
+    "q5": "def"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 5,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "a446ead2",
+   "examId": "e1",
+   "userId": "s4",
+   "startedAt": "2026-12-23T02:57:11.364Z",
+   "finishedAt": "2026-12-23T03:07:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 2,
+    "q2": 1,
+    "q3": [
+     0,
+     1,
+     3
+    ],
+    "q4": true,
+    "q5": "def"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 1,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 7,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "ai3x9dxk",
+   "examId": "e1",
+   "userId": "s5",
+   "startedAt": "2026-12-23T03:27:11.364Z",
+   "finishedAt": "2026-12-23T03:38:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 1,
+    "q2": 1,
+    "q3": [
+     0,
+     1,
+     3
+    ],
+    "q4": false,
+    "q5": "def"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 10,
+   "max": 10,
+   "pending": 0
+  },
+  {
+   "id": "afgb1k23",
+   "examId": "e1",
+   "userId": "s6",
+   "startedAt": "2026-12-23T03:57:11.364Z",
+   "finishedAt": "2026-12-23T04:09:11.364Z",
+   "status": "finished",
+   "qs": [
+    {
+     "qid": "q1",
+     "points": 2
+    },
+    {
+     "qid": "q2",
+     "points": 2
+    },
+    {
+     "qid": "q3",
+     "points": 3
+    },
+    {
+     "qid": "q4",
+     "points": 1
+    },
+    {
+     "qid": "q5",
+     "points": 2
+    }
+   ],
+   "optMap": {},
+   "answers": {
+    "q1": 1,
+    "q2": 2,
+    "q3": [
+     2
+    ],
+    "q4": false,
+    "q5": "n/a"
+   },
+   "flags": [],
+   "manual": {},
+   "tabLeaves": 0,
+   "cursor": 0,
+   "maxReached": 0,
+   "score": 3,
+   "max": 10,
+   "pending": 1
+  }
+ ],
+ "notifRead": {},
+ "templates": [],
+ "notices": [],
+ "generatedAt": 1798061231365
+}

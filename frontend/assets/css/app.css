@@ -1,0 +1,6 @@
+
+/* question editor: the student's view of the text under the field, and symbol runs kept as typed */
+.qprev { border: 1px solid var(--bs-border-color); border-radius: .5rem; background: var(--bs-tertiary-bg); }
+.qprev-h { font-size: .75rem; color: var(--bs-secondary-color); padding: .35rem .7rem; border-bottom: 1px solid var(--bs-border-color); }
+.qprev-b { padding: .6rem .8rem; font-size: 1rem; line-height: 1.5; min-height: 2.4rem; }
+.sym { unicode-bidi: isolate; }

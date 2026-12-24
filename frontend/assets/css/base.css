@@ -1,0 +1,45 @@
+/* ===== base.css — reset, page ground, type scale, focus, print ===== */
+* { -webkit-tap-highlight-color: transparent; }
+html { font-size: var(--text); }
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text);
+  line-height: var(--leading);
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 600; line-height: 1.35; color: var(--ink); margin: 0 0 .5em; letter-spacing: 0; }
+h1 { font-size: 1.7rem; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+h4, h5 { font-size: 1rem; }
+p { margin: 0 0 .9rem; }
+small, .small { font-size: .85rem; }
+hr { border-color: var(--line); opacity: 1; }
+a { color: var(--brand); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { color: var(--brand-dark); }
+code, kbd, pre, samp { font-family: var(--font-code); }
+::selection { background: rgba(var(--brand-rgb), .18); }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+.skip-link { position: absolute; inset-inline-start: .75rem; top: -4rem; z-index: 2000; background: var(--brand); color: #fff; padding: .6rem 1rem; border-radius: var(--r-sm); }
+.skip-link:focus { top: .75rem; color: #fff; }
+.text-body-secondary, .text-secondary { color: var(--ink-2) !important; }
+.text-brand { color: var(--brand) !important; }
+.bg-brand-soft { background: var(--brand-soft); }
+.visually-hidden-focusable:focus { outline: 2px solid var(--brand); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .topbar, .bottom-nav, footer, .no-print, .skip-link, .toast-container { display: none !important; }
+  body { background: #fff !important; }
+  .card { border: 1px solid #ddd !important; box-shadow: none !important; break-inside: avoid; }
+  #main { padding: 0 !important; max-width: none !important; }
+}
+
+/* Arabic needs more room between lines than Latin: taller ascenders and descenders */
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4, [dir="rtl"] h5, [dir="rtl"] h6 { line-height: 1.5; }
+[dir="rtl"] .q-text, [dir="rtl"] .review-item .fw-semibold { line-height: 1.85; }

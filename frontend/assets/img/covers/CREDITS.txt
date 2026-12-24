@@ -1,0 +1,14 @@
+Course cover photos - Pexels (https://www.pexels.com)
+Licence: Pexels Licence - free to use, including commercially, no attribution required,
+modification allowed. Bundling into a project is within the licence.
+https://www.pexels.com/license/
+
+Format: course / pexels photo id / subject / source url
+
+c1	1089440	close-up of programming code on a computer screen	https://www.pexels.com/photo/1089440/
+c2	6804613	workstation computer monitor with HTML editor	https://www.pexels.com/photo/6804613/
+c3	41449931	dynamic screen display of financial market data	https://www.pexels.com/photo/41449931/
+c4	14016664	computer set up on the table	https://www.pexels.com/photo/14016664/
+c5	4425157	blue patch cables plugged on a patch panel	https://www.pexels.com/photo/4425157/
+c6	4508751	server racks in a data center	https://www.pexels.com/photo/4508751/
+c7	19825057	close-up of a data hub diskstation, drive bays	https://www.pexels.com/photo/19825057/

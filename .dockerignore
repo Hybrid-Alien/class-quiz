@@ -1,0 +1,11 @@
+**/.env
+**/.env.*
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.secret_key
+.git
+vm
+k8s
+docs
+backend/tests

@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>كلاس كويز · جامعة السويدي للتكنولوجيا</title>
+<script>
+// Entry point: send the visitor to the right place
+try {
+  var id = sessionStorage.getItem('cqs_session') || localStorage.getItem('cqs_session');
+  var db = JSON.parse(localStorage.getItem('cqs_db_v2') || 'null');
+  var u = db && db.users.filter(function (x) { return x.id === id; })[0];
+  location.replace(u ? (u.role === 'doctor' ? 'doctor-dashboard.html' : 'student-home.html') : 'login.html');
+} catch (e) { location.replace('login.html'); }
+</script></head><body></body></html>

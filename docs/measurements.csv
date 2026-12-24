@@ -1,0 +1,5 @@
+Metric,VM,Containers,Kubernetes,Hybrid,Measurement method
+Time to start service (seconds),1.08,7.17,6.9,12.4,Measured once per stage
+Disk space used (approx.),430 MB,1.5 GB,494 MB,256 MB + MySQL,Different methods; not directly comparable
+"Idle memory, app + MySQL (MiB)",551,497,393,610,Kubernetes excludes cluster overhead
+App replicas during measurement,1,1,2,2,
